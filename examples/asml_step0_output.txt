@@ -1,0 +1,182 @@
+======================================================================
+Step 0: Computation Table — ASML Holding, LOCKED TEMPLATE v2
+======================================================================
+
+INPUTS (from verified data pack only + locked v1 assumptions):
+  current_price: 1225.6
+  shares_m: 384.1
+  net_cash_m: 8931.0
+  oe_3yr_avg_m: 7824.0
+  oe_forward_m: 12500.0
+  growth_y2_5: 0.12
+  growth_y6_10: 0.08
+  terminal_growth: 0.02
+  discount_rate: 0.065
+  oe_multiple_low: 20
+  oe_multiple_high: 25
+  graham_earnings_m: 7505.4
+  graham_multiple_low: 15
+  graham_multiple_high: 20
+  fwd_ni_m: 12900.0
+  fwd_pe_low: 30
+  fwd_pe_high: 35
+  sotp_euv_m: 200000.0
+  sotp_duv_m: 58000.0
+  sotp_service_m: 98000.0
+  w_dcf: 0.3
+  w_fwdpe: 0.3
+  w_sotp: 0.3
+  w_oe: 0.1
+  discount_low: 0.2
+  discount_high: 0.3
+
+  NOTE: oe_forward_m and fwd_ni_m are ESTIMATES (FY2026 guidance
+  based). Cite as estimates, not data-pack facts.
+  NOTE: net cash uses EUR 8,931M (excl. leases) everywhere;
+  the incl.-leases figure EUR 8,632M is display only.
+  NOTE: BV/share EUR 50.89 is the data-pack figure (2025-12-31
+  shares 385.42M); valuation per-share uses current 384.10M.
+  NOTE: backlog EUR 38,797M is NOT revenue.
+
+Owner earnings 3-yr avg FCF (reference only): EUR 7,824.0M
+  Per share: EUR 20.37
+  OE multiple 20-25x on 3-yr avg would give EUR 430.65 - 532.49 (depressed, not used)
+
+--- DCF WACC -1% (5.5%) ---
+Year | Earnings (EUR M) | Disc Factor | PV (EUR M)
+   1 |       12,500.0 | 0.947867 |     11,848.3
+   2 |       14,000.0 | 0.898452 |     12,578.3
+   3 |       15,680.0 | 0.851614 |     13,353.3
+   4 |       17,561.6 | 0.807217 |     14,176.0
+   5 |       19,669.0 | 0.765134 |     15,049.4
+   6 |       21,242.5 | 0.725246 |     15,406.0
+   7 |       22,941.9 | 0.687437 |     15,771.1
+   8 |       24,777.3 | 0.651599 |     16,144.8
+   9 |       26,759.4 | 0.617629 |     16,527.4
+  10 |       28,900.2 | 0.585431 |     16,919.1
+  Sum PV 10yr: 147,773.9
+  Terminal Value: 842,234.5
+  PV Terminal: 493,069.8
+  Terminal % of EV: 76.9%
+  EV: 640,843.7
+  + Net Cash: 8,931.0
+  Equity: 649,774.7
+  Per-share: EUR 1,691.68
+
+--- DCF WACC base (6.5%) ---
+Year | Earnings (EUR M) | Disc Factor | PV (EUR M)
+   1 |       12,500.0 | 0.938967 |     11,737.1
+   2 |       14,000.0 | 0.881659 |     12,343.2
+   3 |       15,680.0 | 0.827849 |     12,980.7
+   4 |       17,561.6 | 0.777323 |     13,651.0
+   5 |       19,669.0 | 0.729881 |     14,356.0
+   6 |       21,242.5 | 0.685334 |     14,558.2
+   7 |       22,941.9 | 0.643506 |     14,763.3
+   8 |       24,777.3 | 0.604231 |     14,971.2
+   9 |       26,759.4 | 0.567353 |     15,182.1
+  10 |       28,900.2 | 0.532726 |     15,395.9
+  Sum PV 10yr: 139,938.7
+  Terminal Value: 655,071.2
+  PV Terminal: 348,973.5
+  Terminal % of EV: 71.4%
+  EV: 488,912.2
+  + Net Cash: 8,931.0
+  Equity: 497,843.2
+  Per-share: EUR 1,296.13
+
+--- DCF WACC +1% (7.5%) ---
+Year | Earnings (EUR M) | Disc Factor | PV (EUR M)
+   1 |       12,500.0 | 0.930233 |     11,627.9
+   2 |       14,000.0 | 0.865333 |     12,114.7
+   3 |       15,680.0 | 0.804961 |     12,621.8
+   4 |       17,561.6 | 0.748801 |     13,150.1
+   5 |       19,669.0 | 0.696559 |     13,700.6
+   6 |       21,242.5 | 0.647962 |     13,764.3
+   7 |       22,941.9 | 0.602755 |     13,828.4
+   8 |       24,777.3 | 0.560702 |     13,892.7
+   9 |       26,759.4 | 0.521583 |     13,957.3
+  10 |       28,900.2 | 0.485194 |     14,022.2
+  Sum PV 10yr: 132,679.9
+  Terminal Value: 535,967.4
+  PV Terminal: 260,048.1
+  Terminal % of EV: 66.2%
+  EV: 392,728.0
+  + Net Cash: 8,931.0
+  Equity: 401,659.0
+  Per-share: EUR 1,045.71
+
+Method 1 OE multiple 20-25x on FORWARD OE EUR 12,500M (ESTIMATE) + net cash EUR 8,931M:
+  Equity: EUR 258,931.0M - 321,431.0M
+  Per-share: EUR 674.12 - 836.84
+Method 3 Graham P/E 15-20x on 5-yr avg net EUR 7,505.4M + net cash:
+  Equity: EUR 121,512.0M - 159,039.0M
+  Per-share: EUR 316.36 - 414.06
+Method 4 Forward P/E 30-35x on FY2026E EPS EUR 33.59 (ESTIMATE):
+  Per-share: EUR 1,007.55 - 1,175.48
+Method 5 SOTP: EUV EUR 200,000M + DUV EUR 58,000M + Service EUR 98,000M = EUR 356,000M + net cash EUR 8,931M:
+  Equity: EUR 364,931.0M
+  Per-share: EUR 950.09 (point estimate)
+
+Reconciliation (locked: weighted 30% DCF / 30% Forward P/E /
+  30% SOTP / 10% Owner Earnings; range and midpoint both computed):
+  Weighted low  = 0.30 x 1,045.71 + 0.30 x 1,007.55 + 0.30 x 950.09 + 0.10 x 674.12 = EUR 968.42
+  Weighted high = 0.30 x 1,691.68 + 0.30 x 1,175.48 + 0.30 x 950.09 + 0.10 x 836.84 = EUR 1,228.86
+  IV Low = EUR 968.42
+  IV High = EUR 1,228.86
+  IV Midpoint = (Low + High) / 2 = EUR 1,098.64
+  Cross-check, weighted method-midpoint (DCF base 1,296.13): EUR 1,076.87 (within 2% of range midpoint; difference is
+  DCF sensitivity asymmetry, not an error)
+  Method spread among reconciled methods (max high / min low,
+  Graham excluded from weighting as backward-looking): 2.51x
+
+Buy range (locked: low=mid*(1-30%), high=mid*(1-20%)): EUR 769.05 - 878.91
+
+Current price positioning:
+  Market cap: EUR 470,753.0M (data pack ~EUR 468,730M is approximate)
+  Price vs IV midpoint: +11.6%
+  Price vs IV low: +26.6%
+  Price vs IV high: -0.3%
+  Price vs buy low: +59.4%
+  Price vs DCF base: -5.4%
+  Q8 discount range (IV-price)/IV: -26.6% to +0.3%
+
+Narrative ratios (locked formulas):
+  Dividend yield: 0.61%
+  Payout ratio FY2025: 30.3%
+  P/E FY2025 (EPS 24.73): 49.56x
+  P/E TTM (EPS 35.01): 35.01x
+  P/B (BV/share 50.89): 24.08x
+  FCF yield (3-yr avg FCF / mktcap): 1.66%
+  Net cash / share: EUR 23.25
+  OE / share (3-yr avg FCF): EUR 20.37
+  OCF / Net Income FY2025: 131.7%
+  OCF / Net Income FY2024: 147.5%
+  OCF / Net Income FY2023: 69.4%
+  ROE FY2025 (NI / year-end equity): 49.0%
+  ROIC: UNVERIFIED (invested capital not in data pack)
+  Zero-revenue survival (net cash / FY2025 opex): 1.50 years
+  Backlog / FY2025 revenue: 1.19x
+
+======================================================================
+Valuation Summary Table (SINGLE SOURCE OF TRUTH — copy verbatim):
+  IV Low: EUR 968.42
+  IV High: EUR 1,228.86
+  IV Midpoint: EUR 1,098.64
+  Buy Low: EUR 769.05
+  Buy High: EUR 878.91
+  Discount tier: 20%-30% (midpoint 70%-80%)
+  Net Cash: EUR 8,931M (excl. leases)
+  Shares: 384.10M
+  Discount rate: 6.5%
+  Growth: Y2-5 12.0%, Y6-10 8.0%, terminal 2.0%
+  DCF base per-share: EUR 1,296.13
+  DCF sensitivity: EUR 1,045.71 - 1,691.68
+  Method 1 (fwd OE) per-share: EUR 674.12 - 836.84
+  Method 3 (Graham) per-share: EUR 316.36 - 414.06
+  Method 4 (fwd P/E) per-share: EUR 1,007.55 - 1,175.48
+  Method 5 (SOTP) per-share: EUR 950.09
+======================================================================
+CHECKS PASSED: Year 6 = Year 5 x (1+g2); Year 10 chain intact;
+  reconciliation = weighted 30/30/30/10, range and midpoint computed;
+  buy range from midpoint; ROIC UNVERIFIED; net cash excl. leases.
+======================================================================

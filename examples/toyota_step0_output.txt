@@ -1,0 +1,151 @@
+======================================================================
+Step 0: Computation Table — Toyota Motor (7203), LOCKED TEMPLATE v2
+======================================================================
+
+INPUTS (from verified data pack only):
+  current_price: 3447.0
+  shares_m: 11842.23426
+  auto_net_cash_m: 7000000.0
+  oe_fy2024_m: 1950000.0
+  oe_fy2025_m: 1435930.0
+  oe_fy2026_m: 2945920.0
+  dcf_base_m: 3000000.0
+  growth_10yr: 0.02
+  terminal_growth: 0.01
+  discount_rate: 0.055
+  oe_multiple_low: 10
+  oe_multiple_high: 15
+  graham_earnings_m: 3771909.0
+  graham_multiple_low: 10
+  graham_multiple_high: 12
+  discount_low: 0.4
+  discount_high: 0.5
+
+  NOTE: oe_fy2024_m is an ESTIMATE (OCF ~4,210,000 minus PP&E
+  capex ~2,260,000 in line with FY2025). Cite as estimate.
+  NOTE: BV/share 3,370.89 corrects data pack 3,062.82 (avg shares).
+  NOTE: consolidated net debt 30,636,538M is DISPLAY ONLY,
+  never used in valuation (FS debt backed by receivables).
+
+Owner earnings 3-yr avg (PP&E FCF): JPY 2,110,616.7M
+
+--- DCF WACC -1% (4.5%) ---
+Year | Earnings (JPY M) | Disc Factor | PV (JPY M)
+   1 |    3,060,000.0 | 0.956938 |  2,928,229.7
+   2 |    3,121,200.0 | 0.915730 |  2,858,176.3
+   3 |    3,183,624.0 | 0.876297 |  2,789,798.9
+   4 |    3,247,296.5 | 0.838561 |  2,723,057.3
+   5 |    3,312,242.4 | 0.802451 |  2,657,912.4
+   6 |    3,378,487.3 | 0.767896 |  2,594,326.0
+   7 |    3,446,057.0 | 0.734828 |  2,532,260.8
+   8 |    3,514,978.1 | 0.703185 |  2,471,680.4
+   9 |    3,585,277.7 | 0.672904 |  2,412,549.2
+  10 |    3,656,983.3 | 0.643928 |  2,354,832.8
+  Sum PV 10yr: 26,322,823.6
+  Terminal Value: 105,530,088.4
+  PV Terminal: 67,953,745.2
+  Terminal % of EV: 72.1%
+  EV: 94,276,568.8
+  + Auto Net Cash: 7,000,000.0
+  Equity: 101,276,568.8
+  Per-share: JPY 8,552.15
+
+--- DCF WACC base (5.5%) ---
+Year | Earnings (JPY M) | Disc Factor | PV (JPY M)
+   1 |    3,060,000.0 | 0.947867 |  2,900,473.9
+   2 |    3,121,200.0 | 0.898452 |  2,804,249.7
+   3 |    3,183,624.0 | 0.851614 |  2,711,217.7
+   4 |    3,247,296.5 | 0.807217 |  2,621,272.1
+   5 |    3,312,242.4 | 0.765134 |  2,534,310.5
+   6 |    3,378,487.3 | 0.725246 |  2,450,233.8
+   7 |    3,446,057.0 | 0.687437 |  2,368,946.4
+   8 |    3,514,978.1 | 0.651599 |  2,290,355.8
+   9 |    3,585,277.7 | 0.617629 |  2,214,372.4
+  10 |    3,656,983.3 | 0.585431 |  2,140,909.8
+  Sum PV 10yr: 25,036,342.1
+  Terminal Value: 82,078,957.6
+  PV Terminal: 48,051,531.7
+  Terminal % of EV: 65.7%
+  EV: 73,087,873.8
+  + Auto Net Cash: 7,000,000.0
+  Equity: 80,087,873.8
+  Per-share: JPY 6,762.90
+
+--- DCF WACC +1% (6.5%) ---
+Year | Earnings (JPY M) | Disc Factor | PV (JPY M)
+   1 |    3,060,000.0 | 0.938967 |  2,873,239.4
+   2 |    3,121,200.0 | 0.881659 |  2,751,835.0
+   3 |    3,183,624.0 | 0.827849 |  2,635,560.2
+   4 |    3,247,296.5 | 0.777323 |  2,524,198.5
+   5 |    3,312,242.4 | 0.729881 |  2,417,542.3
+   6 |    3,378,487.3 | 0.685334 |  2,315,392.6
+   7 |    3,446,057.0 | 0.643506 |  2,217,559.1
+   8 |    3,514,978.1 | 0.604231 |  2,123,859.4
+   9 |    3,585,277.7 | 0.567353 |  2,034,118.9
+  10 |    3,656,983.3 | 0.532726 |  1,948,170.2
+  Sum PV 10yr: 23,841,475.6
+  Terminal Value: 67,155,510.8
+  PV Terminal: 35,775,489.0
+  Terminal % of EV: 60.0%
+  EV: 59,616,964.6
+  + Auto Net Cash: 7,000,000.0
+  Equity: 66,616,964.6
+  Per-share: JPY 5,625.37
+
+Method 1 OE multiple 10-15x on 3-yr avg OE JPY 2,110,617M + auto net cash JPY 7,000,000M:
+  Equity: JPY 28,106,166.7M - 38,659,250.0M
+  Per-share: JPY 2,373.38 - 3,264.52
+Method 3 Graham P/E 10-12x on 5-yr avg net JPY 3,771,909M (Equity directly):
+  Equity: JPY 37,719,090.0M - 45,262,908.0M
+  Per-share: JPY 3,185.13 - 3,822.16
+
+Reconciliation (locked: envelope of OE multiple + Graham ONLY;
+  DCF excluded as non-overlapping outlier, see below):
+  Method lows: OE 2,373.38, Graham 3,185.13 -> IV Low = JPY 2,373.38
+  Method highs: OE 3,264.52, Graham 3,822.16 -> IV High = JPY 3,822.16
+  IV Midpoint = JPY 3,097.77
+  DCF (excluded): base JPY 6,762.90, sensitivity JPY 5,625.37 - 8,552.15
+  DCF low (6.5%) / Graham high = 1.47x (DCF low is above Graham high -> no overlap)
+  Full spread incl. DCF: JPY 2,373.38 - 8,552.15 = 3.60x (>2x -> Rule 37 triggered)
+
+Buy range (locked: low=mid*(1-50%), high=mid*(1-40%)): JPY 1,548.89 - 1,858.66
+
+Current price positioning:
+  Market cap: JPY 40,820,181.5M
+  Price vs IV midpoint: +11.3%
+  Price vs IV low: +45.2%
+  Price vs IV high: -9.8%
+  Price vs buy low: +122.5%
+  Price vs DCF base: -49.0%
+
+Narrative ratios (locked formulas):
+  Dividend yield: 2.76%
+  Payout ratio FY2026: 32.2%
+  P/E FY2026 (EPS 295.25): 11.67x
+  P/E 3-yr avg EPS: 9.03x
+  P/B (BV/share 3370.89): 1.02x
+  FCF yield (3-yr avg OE / mktcap): 5.17%
+  OCF / Net Income FY2026: 142.2%
+  OCF / Net Income FY2025: 77.6%
+  OCF / Net Income FY2024: 85.1%
+  Owner earnings / Net Income FY2026 (PP&E FCF): 76.6%
+
+======================================================================
+Valuation Summary Table (SINGLE SOURCE OF TRUTH — copy verbatim):
+  IV Low: JPY 2,373.38
+  IV High: JPY 3,822.16
+  IV Midpoint: JPY 3,097.77
+  Buy Low: JPY 1,548.89
+  Buy High: JPY 1,858.66
+  Discount tier: 40%-50% (midpoint 50%-60%)
+  Auto Net Cash: JPY 7,000,000M (approx, company)
+  Shares: 11842.23426M
+  Discount rate: 5.5%
+  Growth: 10yr 2.0%, terminal 1.0%
+  DCF base per-share: JPY 6,762.90 (CEILING, excluded)
+  DCF sensitivity: JPY 5,625.37 - 8,552.15
+======================================================================
+CHECKS PASSED: Year 6 = Year 5 x (1+g); Year 10 chain intact;
+  reconciliation = envelope of OE + Graham; DCF excluded as outlier;
+  buy range from midpoint; BV/share uses current shares.
+======================================================================

@@ -1,0 +1,139 @@
+======================================================================
+Step 0: Computation Table — Mindray 迈瑞医疗, LOCKED TEMPLATE v2
+======================================================================
+
+INPUTS (from verified data pack only + locked estimates):
+  current_price: 184.0
+  shares_m: 1211.8
+  net_cash_m: 17562.0
+  net_cash_alt_m: 18357.0
+  oe_3yr_avg_m: 8984.0
+  oe_forward_m: 9307.0
+  growth_y2_5: 0.08
+  growth_y6_10: 0.05
+  terminal_growth: 0.02
+  discount_rate: 0.08
+  oe_multiple_low: 15
+  oe_multiple_high: 20
+  graham_earnings_m: 9799.0
+  graham_multiple_low: 15
+  graham_multiple_high: 20
+  fwd_ni_m: 8468.0
+  fwd_pe_low: 20
+  fwd_pe_high: 25
+  w_dcf: 0.4
+  w_fwdpe: 0.4
+  w_oe: 0.2
+  discount_low: 0.2
+  discount_high: 0.3
+
+  NOTE: oe_forward_m and fwd_ni_m are ESTIMATES (broker, Nov 2026).
+  Cite as estimates, not data-pack facts.
+  NOTE: net cash uses CNY 17,562M (cash & equivalents 17,690 - debt 128);
+  broad money funds CNY 18,485M is a different definition, display only.
+  NOTE: BV/share CNY 31.44 is the data-pack figure (2025-12-31);
+  valuation per-share uses current 1,211.80M shares.
+  NOTE: NI is attributable net income (归母净利润) only;
+  2025 total net income CNY 8,451M is a different number — never used.
+
+Owner earnings 3-yr avg FCF (reference only): CNY 8984.0M
+  Per share: CNY 7.41
+  OE multiple 15-20x on 3-yr avg would give CNY 125.70 - 162.77 (depressed, not used)
+
+--- DCF WACC -1% (7.0%) ---
+Year | Earnings (CNY M) | Disc Factor | PV (CNY M)
+   1 |        9,307.0 | 0.934579 |      8,698.1
+   2 |       10,051.6 | 0.873439 |      8,779.4
+   3 |       10,855.7 | 0.816298 |      8,861.5
+   4 |       11,724.1 | 0.762895 |      8,944.3
+   5 |       12,662.1 | 0.712986 |      9,027.9
+   6 |       13,295.2 | 0.666342 |      8,859.1
+   7 |       13,959.9 | 0.622750 |      8,693.5
+   8 |       14,657.9 | 0.582009 |      8,531.0
+   9 |       15,390.8 | 0.543934 |      8,371.6
+  10 |       16,160.4 | 0.508349 |      8,215.1
+  Sum PV 10yr: 86,981.6
+  Terminal Value: 329,671.5
+  PV Terminal: 167,588.3
+  Terminal % of EV: 65.8%
+  EV: 254,569.9
+  + Net Cash: 17,562.0
+  Equity: 272,131.9
+  Per-share: CNY 224.57
+
+--- DCF WACC base (8.0%) ---
+Year | Earnings (CNY M) | Disc Factor | PV (CNY M)
+   1 |        9,307.0 | 0.925926 |      8,617.6
+   2 |       10,051.6 | 0.857339 |      8,617.6
+   3 |       10,855.7 | 0.793832 |      8,617.6
+   4 |       11,724.1 | 0.735030 |      8,617.6
+   5 |       12,662.1 | 0.680583 |      8,617.6
+   6 |       13,295.2 | 0.630170 |      8,378.2
+   7 |       13,959.9 | 0.583490 |      8,145.5
+   8 |       14,657.9 | 0.540269 |      7,919.2
+   9 |       15,390.8 | 0.500249 |      7,699.2
+  10 |       16,160.4 | 0.463193 |      7,485.4
+  Sum PV 10yr: 82,715.5
+  Terminal Value: 274,726.2
+  PV Terminal: 127,251.4
+  Terminal % of EV: 60.6%
+  EV: 209,966.9
+  + Net Cash: 17,562.0
+  Equity: 227,528.9
+  Per-share: CNY 187.76
+
+--- DCF WACC +1% (9.0%) ---
+Year | Earnings (CNY M) | Disc Factor | PV (CNY M)
+   1 |        9,307.0 | 0.917431 |      8,538.5
+   2 |       10,051.6 | 0.841680 |      8,460.2
+   3 |       10,855.7 | 0.772183 |      8,382.6
+   4 |       11,724.1 | 0.708425 |      8,305.7
+   5 |       12,662.1 | 0.649931 |      8,229.5
+   6 |       13,295.2 | 0.596267 |      7,927.5
+   7 |       13,959.9 | 0.547034 |      7,636.6
+   8 |       14,657.9 | 0.501866 |      7,356.3
+   9 |       15,390.8 | 0.460428 |      7,086.4
+  10 |       16,160.4 | 0.422411 |      6,826.3
+  Sum PV 10yr: 78,749.5
+  Terminal Value: 235,479.6
+  PV Terminal: 99,469.1
+  Terminal % of EV: 55.8%
+  EV: 178,218.6
+  + Net Cash: 17,562.0
+  Equity: 195,780.6
+  Per-share: CNY 161.56
+
+Method 1 OE multiple 15-20x on FORWARD OE CNY 9307M (ESTIMATE) + net cash CNY 17562M:
+  Equity: CNY 157,167.0M - 203,702.0M
+  Per-share: CNY 129.70 - 168.10
+Method 3 Graham P/E 15-20x on 5-yr avg net CNY 9799.0M + net cash:
+  Equity: CNY 164,547.0M - 213,542.0M
+  Per-share: CNY 135.79 - 176.22
+Method 4 Forward P/E 20-25x on FY2026E EPS CNY 6.99 (ESTIMATE):
+  Per-share: CNY 139.76 - 174.70
+
+Reconciliation (locked: weighted 40% DCF / 40% Forward P/E /
+  20% Forward OE; Graham shown for reference only, NOT weighted):
+  Weighted low = 0.40x161.56 + 0.40x139.76 + 0.20x129.70 = CNY 146.47
+  Weighted high = 0.40x224.57 + 0.40x174.70 + 0.20x168.10 = CNY 193.33
+  IV Midpoint = CNY 169.90
+  Cross-check (DCF base CNY 187.76 weighted): CNY 167.78
+  Cross-check diff vs midpoint: 1.25%
+  Method spread (max high / min low, excl. Graham): 1.73x
+  Method spread (max high / min low, incl. Graham): 1.73x
+
+Valuation Summary Table:
+  IV Low: CNY 146.47
+  IV High: CNY 193.33
+  IV Midpoint: CNY 169.90
+  Buy Low: CNY 118.93 (midpoint x 0.70)
+  Buy High: CNY 135.92 (midpoint x 0.80)
+  Current Price: CNY 184.00
+  Price vs Midpoint: +8.3%
+  Price vs IV High: -4.8%
+  Price vs IV Low: +25.6%
+  Price vs Buy Low: +54.7%
+  Price vs Buy High: +35.4%
+  Q8 discount (IV-Price)/IV: -25.6% to +4.8%
+  DCF base per-share: CNY 187.76
+  DCF sensitivity: CNY 161.56 - 224.57
