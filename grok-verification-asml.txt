@@ -1,0 +1,22 @@
+Grok Build verification — ASML calculator
+=========================================
+Date: 2026-12-06
+Tool: Grok Build CLI 1.0.77, headless run (grok -p)
+Command run: python3 calculators/asml_valuation_v2_template.py
+Compared against: examples/asml_step0_output.txt
+
+Result: output matches examples/asml_step0_output.txt EXACTLY.
+Independent check: diff of the rerun output against the example file
+returned zero differences (0 lines changed).
+
+Valuation Summary Table (from the run):
+  IV Low: EUR 968.42
+  IV High: EUR 1,228.86
+  IV Midpoint: EUR 1,098.64
+  Buy Low: EUR 769.05
+  Buy High: EUR 878.91
+
+Note: the Grok agent's own reply named the model grok-4.7, but the
+local CLI's model list after login shows grok-4.6 as default, so the
+model version is not asserted here. No calculator or example file
+was edited in this run.
