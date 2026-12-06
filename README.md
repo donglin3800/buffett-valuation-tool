@@ -118,6 +118,11 @@ Notes on the table:
 
 - ASML, Toyota, LVMH: calculators run, Step 0 outputs verified,
   verdicts are "do not buy / watch" at the prices above.
+- ASML calculator has now been run once under Grok Build
+  (2026-12-06, Grok Build CLI 1.0.77, headless): its output
+  matched `examples/asml_step0_output.txt` exactly — see
+  `grok-verification-asml.txt`. No calculator or example file
+  was changed in that run.
 - Mindray (300760.SZ): calculator runs, Step 0 output verified,
   report in progress — no verdict yet.
 - The tool is deliberately small: four calculators, one method file,
