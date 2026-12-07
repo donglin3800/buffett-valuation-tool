@@ -81,9 +81,23 @@ it. Do not edit the formulas.
 
 ## Results
 
-Prices and data packs are dated 2026-12-03 (ASML, Toyota, LVMH) and
-2026-12-04 (Mindray). All figures are copied verbatim from the
-`examples/` outputs. Currencies are as labelled; do not convert.
+The table below covers all 13 stocks screened so far, in two tiers.
+**Tier 1 (ASML, Toyota, LVMH, Mindray)** have locked-template
+calculators in `calculators/` and verbatim Step 0 outputs in
+`examples/`; their figures are copied verbatim from those outputs.
+**Tier 2 (Zhangzidao, Kweichow Moutai, BYD, Tencent, Apple,
+NVIDIA, Coca-Cola, Pfizer, SAP)** were screened earlier with the
+buffett skill in Free Claude Code; they have no locked-template
+calculator and no Step 0 output file in this repo, and their figures
+are the final verified versions of those screened reports. The full
+per-stock notes, including each screened stock's limitations, are in
+[SCREENED_STOCKS.md](SCREENED_STOCKS.md). A "—" means the figure
+was not recorded in the verified notes.
+
+Prices and data packs are dated 2026-12-02 to 2026-12-04. All
+figures are copied verbatim from the `examples/` outputs (Tier 1)
+or the verified screened reports (Tier 2). Currencies are as
+labelled; do not convert.
 
 | Company | Price | IV low – high | IV midpoint | Buy range | Verdict |
 |---|---|---|---|---|---|
@@ -91,6 +105,15 @@ Prices and data packs are dated 2026-12-03 (ASML, Toyota, LVMH) and
 | Toyota Motor (7203.T) | JPY 3,447.00 | JPY 2,373.38 – 3,822.16 | JPY 3,097.77 | JPY 1,548.89 – 1,858.66 | Do not buy / watch — price is +11.3% above the IV midpoint, far above the buy range |
 | LVMH (MC) | EUR 398.80 | EUR 261.63 – 393.75 | EUR 327.69 | EUR 196.62 – 229.39 | Do not buy / watch — price is +1.3% above the IV high and +21.7% above the IV midpoint, far above the buy range |
 | Mindray 迈瑞医疗 (300760.SZ) | CNY 184.00 | CNY 146.47 – 193.33 | CNY 169.90 | CNY 118.93 – 135.92 | **Work in progress — no verdict.** Step 0 calculator output only; the report is not finished and Segment 2 has not been verified yet |
+| Zhangzidao 獐子岛 (002069) | CNY 3.38 | — (none) | — (none) | — (none) | Do not buy at any price — integrity veto (Q7, 2020 CSRC penalty for false 2016/2017 annual reports) |
+| Kweichow Moutai 贵州茅台 (600519) | CNY 1,469.78 | CNY 1,000 – 1,238 | — (not recorded) | CNY 1,035 – 1,185 | Keep Watching — IV is the first-run figure, buy range is the rerun figure |
+| BYD 比亚迪 (002594) | CNY 73.13 | CNY 50 – 70 | CNY 60 | CNY 48 – 56 | Keep Watching |
+| Tencent 腾讯 (00700.HK) | HKD 337.40 | HKD 530 – 670 | HKD 600 | HKD 300 – 355 | **Buy** — flipped from Keep Watching on rerun; figures are the rerun's valuation-section figures |
+| Apple (AAPL) | USD 350.95 | USD 156 – 201 | — (not recorded) | USD 125 – 143 | Keep Watching — final patch-7 version |
+| NVIDIA (NVDA) | USD 151.72 | USD 102.49 – 112.86 | USD 107.68 | USD 53.84 – 64.61 | Do not buy — score 10/10 |
+| Coca-Cola (KO) | USD 94.58 | USD 41.54 – 55.39 | USD 48.46 | USD 29.08 – 33.92 | Do not buy — score 10/10 |
+| Pfizer (PFE) | — (not recorded) | USD 12.71 – 13.17 | USD 12.94 | USD 6.47 – 7.76 | Do not buy — score 10/10, checklist 112 PASS / 0 FAIL |
+| SAP (SAP.DE) | EUR 186.02 | EUR 43.94 – 139.24 | EUR 91.59 | EUR 54.96 – 64.12 | Do not buy — score 10/10 |
 
 Notes on the table:
 
@@ -116,6 +139,14 @@ Notes on the table:
 
 ## Current status
 
+- 13 stocks screened in total: 4 with locked-template calculators
+  (ASML, Toyota, LVMH, Mindray) and 9 screened with the buffett
+  skill in Free Claude Code (Zhangzidao, Kweichow Moutai, BYD,
+  Tencent, Apple, NVIDIA, Coca-Cola, Pfizer, SAP). Full per-stock
+  notes are in [SCREENED_STOCKS.md](SCREENED_STOCKS.md).
+- All verdicts are do not buy / watch, except Tencent (Buy) and
+  Zhangzidao (do not buy at any price); Mindray is still work in
+  progress with no verdict yet.
 - ASML, Toyota, LVMH: calculators run, Step 0 outputs verified,
   verdicts are "do not buy / watch" at the prices above.
 - ASML calculator has now been run once under Grok Build
