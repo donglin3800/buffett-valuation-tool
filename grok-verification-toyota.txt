@@ -1,0 +1,24 @@
+Grok Build verification — Toyota calculator
+==========================================
+Date: 2026-12-07
+Tool: Grok Build CLI 1.0.77, headless run (grok -p --always-approve)
+Command run: python3 calculators/toyota_valuation_v2_template.py
+Compared against: examples/toyota_step0_output.txt
+
+Result: output matches examples/toyota_step0_output.txt EXACTLY.
+Independent check: diff of the rerun output against the example file
+returned zero differences (0 lines changed). The Grok reply's printed
+output, extracted verbatim, also diffed zero lines against the
+example file.
+
+Valuation Summary Table (from the run):
+  IV Low: JPY 2,373.38
+  IV High: JPY 3,822.16
+  IV Midpoint: JPY 3,097.77
+  Buy Low: JPY 1,548.89
+  Buy High: JPY 1,858.66
+
+Note: the model version is not asserted here. The local CLI reports
+its default as grok-4.7, but the CLI default list has shown grok-4.6
+before, so no model version is claimed. No calculator or example file
+was edited in this run.

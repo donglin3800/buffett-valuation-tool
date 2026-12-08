@@ -21,24 +21,27 @@ The 13 stocks fall into two tiers, and the difference matters:
   Step 0 output file in this repo**. Their figures below are the
   final verified versions of those screened reports, with the
   limitations noted per stock. Do not treat them as
-  locked-template results.
+  locked-template results. A workspace search on 2026-12-07
+  found no verified calculator or Step 0 output for any of
+  these nine stocks, so none was added here.
 
 Summary: of the 13, only Tencent is a Buy; Zhangzidao is do-not-buy
-at any price; all others are Do not buy / watch, except Mindray,
-which is still work in progress with no verdict yet.
+at any price; all others are Do not buy / watch.
 
 ## Table — all 13
 
 Prices are the prices at screening, in the currency labelled. Do
 not convert currencies. A "—" means the figure was not recorded in
-the verified notes; it is left blank rather than estimated.
+the verified notes; it is left blank rather than estimated. All
+prices and data packs are dated 2026-12-02 to 2026-12-04 and are
+already stale — verify before acting; no figure here is current.
 
 | Company | Ticker | Price | IV low – high | IV midpoint | Buy range | Verdict | Date / version |
 |---|---|---|---|---|---|---|---|
 | ASML Holding | ASML | EUR 1,225.60 | EUR 968.42 – 1,228.86 | EUR 1,098.64 | EUR 769.05 – 878.91 | Do not buy / watch | 2026-12-03, template v2 |
 | Toyota Motor | 7203.T | JPY 3,447.00 | JPY 2,373.38 – 3,822.16 | JPY 3,097.77 | JPY 1,548.89 – 1,858.66 | Do not buy / watch | 2026-12-03, template v2 |
 | LVMH | MC | EUR 398.80 | EUR 261.63 – 393.75 | EUR 327.69 | EUR 196.62 – 229.39 | Do not buy / watch | 2026-12-03, template v3 |
-| Mindray 迈瑞医疗 | 300760.SZ | CNY 184.00 | CNY 146.47 – 193.33 | CNY 169.90 | CNY 118.93 – 135.92 | Work in progress — no verdict | 2026-12-04, template v2 |
+| Mindray 迈瑞医疗 | 300760.SZ | CNY 184.00 | CNY 146.47 – 193.33 | CNY 169.90 | CNY 118.93 – 135.92 | Do not buy / watch | 2026-12-04, template v2; report `reports/mindray_report.md` (2026-12-07) |
 | Zhangzidao 獐子岛 | 002069 | CNY 3.38 | — (none) | — (none) | — (none) | Do not buy at any price | 2026-12-02 |
 | Kweichow Moutai 贵州茅台 | 600519 | CNY 1,469.78 | CNY 1,000 – 1,238 | — (not recorded) | CNY 1,035 – 1,185 | Keep Watching | 2026-12-02, rerun |
 | BYD 比亚迪 | 002594 | CNY 73.13 | CNY 50 – 70 | CNY 60 | CNY 48 – 56 | Keep Watching | 2026-12-02, rerun |
@@ -63,11 +66,20 @@ the verified notes; it is left blank rather than estimated.
   `examples/toyota_step0_output.txt`. IV JPY 2,373.38–3,822.16,
   midpoint JPY 3,097.77, buy JPY 1,548.89–1,858.66, price
   JPY 3,447.00 (+11.3% above the IV midpoint). Do not buy / watch.
+  Also run once under Grok Build on 2026-12-07 with output
+  matching the example exactly — see
+  `grok-verification-toyota.txt`.
 - **LVMH (MC).** Calculator
   `calculators/lvmh_valuation_v3_template.py`, output
   `examples/lvmh_step0_output.txt`. IV EUR 261.63–393.75,
   midpoint EUR 327.69, buy EUR 196.62–229.39, price EUR 398.80
-  (+1.3% above the IV high). Do not buy / watch. Limitation: its
+  (+1.3% above the IV high). Do not buy / watch. Attempted twice
+  under Grok Build on 2026-12-07 and **not** claimed as verified:
+  Grok's printed output differed by one digit on the same line
+  in both runs (DCF WACC −1%, year 5 discount factor: 0.691559,
+  then 0.687559, against the correct 0.696559; printed PV
+  unchanged at 8931.4). The independent local rerun diffs 0 lines
+  against the example file. Limitation: its
   58-item verification checklist is **56 PASS / 2 FAIL, not all
   pass** — the two failures are a draft-report IV midpoint written
   as 330.00 against the computed 327.69, and a FY2024
@@ -75,11 +87,14 @@ the verified notes; it is left blank rather than estimated.
 - **Mindray 迈瑞医疗 (300760.SZ).** Calculator
   `calculators/mindray_valuation_v2_template.py`, output
   `examples/mindray_step0_output.txt`. IV CNY 146.47–193.33,
-  midpoint CNY 169.90, buy CNY 118.93–135.92, price CNY 184.00.
-  Work in progress — no verdict: the report is not finished and
-  Segment 2 has not been verified yet. Its forward owner earnings
-  and forward net income are broker estimates (November 2026),
-  locked in the template and labelled as estimates.
+  midpoint CNY 169.90, buy CNY 118.93–135.92, price CNY 184.00
+  (+8.3% above the IV midpoint). Do not buy / watch. Full report
+  `reports/mindray_report.md` (2026-12-07): the verdict rests on
+  the verified valuation arithmetic; qualitative questions the
+  verified data pack does not cover are marked UNVERIFIED in the
+  report. Its forward owner earnings and forward net income are
+  broker estimates (November 2026), locked in the template and
+  labelled as estimates.
 
 ## Tier 2 — FCC-screened reports (no locked template, no Step 0 file)
 

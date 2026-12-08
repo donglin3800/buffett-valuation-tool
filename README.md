@@ -79,6 +79,19 @@ To screen a new company, copy one calculator, change **only** the
 INPUTS section to that company's verified data-pack figures, and run
 it. Do not edit the formulas.
 
+## Verify
+
+Re-run all four Tier 1 calculators and check each output against
+its saved Step 0 output. Exits non-zero on any difference:
+
+```sh
+sh scripts/verify.sh
+```
+
+Expected: all four PASS. The script only checks the four Tier 1
+calculators; Tier 2 stocks have no calculator or Step 0 output
+in this repo (see above), so they are not covered by it.
+
 ## Results
 
 The table below covers all 13 stocks screened so far, in two tiers.
@@ -92,7 +105,13 @@ calculator and no Step 0 output file in this repo, and their figures
 are the final verified versions of those screened reports. The full
 per-stock notes, including each screened stock's limitations, are in
 [SCREENED_STOCKS.md](SCREENED_STOCKS.md). A "—" means the figure
-was not recorded in the verified notes.
+was not recorded in the verified notes. A workspace search on
+2026-12-07 found no verified figure for Pfizer's screening price
+or for Kweichow Moutai's IV midpoint, so both dashes stand as-is;
+neither figure was guessed or computed from memory. No verified
+calculator or Step 0 output was found in the workspace for any
+Tier 2 stock either, so none was added: Tier 2 figures remain
+screened-report figures, not Step 0-verified figures.
 
 Prices and data packs are dated 2026-12-02 to 2026-12-04. All
 figures are copied verbatim from the `examples/` outputs (Tier 1)
@@ -104,7 +123,7 @@ labelled; do not convert.
 | ASML Holding (ASML) | EUR 1,225.60 | EUR 968.42 – 1,228.86 | EUR 1,098.64 | EUR 769.05 – 878.91 | Do not buy / watch — price is +11.6% above the IV midpoint and at the top of the IV range, far above the buy range |
 | Toyota Motor (7203.T) | JPY 3,447.00 | JPY 2,373.38 – 3,822.16 | JPY 3,097.77 | JPY 1,548.89 – 1,858.66 | Do not buy / watch — price is +11.3% above the IV midpoint, far above the buy range |
 | LVMH (MC) | EUR 398.80 | EUR 261.63 – 393.75 | EUR 327.69 | EUR 196.62 – 229.39 | Do not buy / watch — price is +1.3% above the IV high and +21.7% above the IV midpoint, far above the buy range |
-| Mindray 迈瑞医疗 (300760.SZ) | CNY 184.00 | CNY 146.47 – 193.33 | CNY 169.90 | CNY 118.93 – 135.92 | **Work in progress — no verdict.** Step 0 calculator output only; the report is not finished and Segment 2 has not been verified yet |
+| Mindray 迈瑞医疗 (300760.SZ) | CNY 184.00 | CNY 146.47 – 193.33 | CNY 169.90 | CNY 118.93 – 135.92 | Do not buy / watch — price is +8.3% above the IV midpoint, far above the buy range. Full report: `reports/mindray_report.md` |
 | Zhangzidao 獐子岛 (002069) | CNY 3.38 | — (none) | — (none) | — (none) | Do not buy at any price — integrity veto (Q7, 2020 CSRC penalty for false 2016/2017 annual reports) |
 | Kweichow Moutai 贵州茅台 (600519) | CNY 1,469.78 | CNY 1,000 – 1,238 | — (not recorded) | CNY 1,035 – 1,185 | Keep Watching — IV is the first-run figure, buy range is the rerun figure |
 | BYD 比亚迪 (002594) | CNY 73.13 | CNY 50 – 70 | CNY 60 | CNY 48 – 56 | Keep Watching |
@@ -145,17 +164,33 @@ Notes on the table:
   Tencent, Apple, NVIDIA, Coca-Cola, Pfizer, SAP). Full per-stock
   notes are in [SCREENED_STOCKS.md](SCREENED_STOCKS.md).
 - All verdicts are do not buy / watch, except Tencent (Buy) and
-  Zhangzidao (do not buy at any price); Mindray is still work in
-  progress with no verdict yet.
+  Zhangzidao (do not buy at any price). Mindray's report is now
+  finished — see `reports/mindray_report.md`; its verdict is
+  do not buy / watch.
 - ASML, Toyota, LVMH: calculators run, Step 0 outputs verified,
   verdicts are "do not buy / watch" at the prices above.
-- ASML calculator has now been run once under Grok Build
-  (2026-12-06, Grok Build CLI 1.0.77, headless): its output
-  matched `examples/asml_step0_output.txt` exactly — see
-  `grok-verification-asml.txt`. No calculator or example file
-  was changed in that run.
+- ASML and Toyota calculators have now each been run once under
+  Grok Build (ASML 2026-12-06, Toyota 2026-12-07, Grok Build CLI
+  1.0.77, headless): both outputs matched their
+  `examples/` files exactly — see `grok-verification-asml.txt`
+  and `grok-verification-toyota.txt`. No calculator or example
+  file was changed in those runs. LVMH was attempted twice under
+  Grok Build on 2026-12-07 and is **not** claimed as verified:
+  Grok's printed output differed from
+  `examples/lvmh_step0_output.txt` by one digit on the same line
+  in both runs (DCF WACC −1%, year 5 discount factor: Grok
+  printed 0.691559, then 0.687559, against the correct 0.696559;
+  the printed PV on that line, 8931.4, was unchanged in both
+  runs, so this is a transcription slip in Grok's reply, not a
+  calculator result). The independent local rerun of the LVMH
+  calculator diffs 0 lines against the example file. No
+  `grok-verification-lvmh.txt` was written.
 - Mindray (300760.SZ): calculator runs, Step 0 output verified,
-  report in progress — no verdict yet.
+  full report finished 2026-12-07 — see
+  `reports/mindray_report.md`. Verdict: do not buy / watch.
+  The report's qualitative questions that the verified data pack
+  does not cover are marked UNVERIFIED in the report; the
+  verdict rests on the verified valuation arithmetic.
 - The tool is deliberately small: four calculators, one method file,
   no data fetching, no API keys, no server. Data packs are assembled
   by hand from company filings and checked before they go into
